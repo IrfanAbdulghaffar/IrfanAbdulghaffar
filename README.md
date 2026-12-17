@@ -1,45 +1,83 @@
-<h1 align="center">Hi 👋, I'm Flutter Developer</h1>
-<!-- <h3 align="center">A passionate frontend developer from Pakistan</h3> -->
+# Hi, I'm Irfan Abdul Ghaffar 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=irfanabdulghaffar&label=Profile%20views&color=0e75b6&style=flat" alt="irfanabdulghaffar" /> </p>
+### Flutter Developer | Mobile App Specialist | Team Lead
 
-<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=irfanabdulghaffar" alt="irfanabdulghaffar" /></a> </p> -->
+I build high-performance iOS and Android applications, combining modern UI/UX design with scalable architecture and reliable backend integrations.
 
-- 🔭 I’m currently working on [Wedding kards](https://play.google.com/store/apps/details?id=com.schuja.weddingcard)
+With **4+ years of software development experience**, I specialize in turning complex ideas into production-ready digital products.
 
-- 🌱 I’m currently learning **Operating System, ProGit**
+- 🔭 **Currently:** Leading mobile app development at The XPertz.
+- 📱 **Specialization:** Flutter, Dart, Clean Architecture, and scalable mobile applications.
+- ⚙️ **Backend:** Laravel, PHP, MongoDB, FastAPI, and REST APIs.
+- 🏗️ **Architecture:** Riverpod, BLoC, GetX, and modular application design.
+- ☁️ **Cloud & Services:** Firebase, Supabase, and API integrations.
+- 🚀 **Experience:** 20+ applications and projects across different domains.
+- 💡 **Interested in:** AI-powered applications, SaaS products, and scalable software solutions.
+- 📝 **Writing:** [Medium](https://medium.com/@irfanjpj19)
+- 🌐 **Portfolio:** [View My Portfolio](https://irfan-abdul-ghaffar-portfolio.vercel.app)
+- 📫 **Email:** [irfanjpj19@gmail.com](mailto\:irfanjpj19@gmail.com)
 
-- 👯 I’m looking to collaborate on [Mehndi Magic](https://play.google.com/store/apps/details?id=com.mehndimagic.app)
+---
 
-- 🤝 I’m looking for help with [Mehndi Magic](https://play.google.com/store/apps/details?id=com.mehndimagic.app)
+### 🛠️ Tech Stack
 
-- 👨‍💻 All of my projects are available at [https://github.com/IrfanAbdulghaffar](https://github.com/IrfanAbdulghaffar)
+**Mobile Development**
 
-- 📝 I regularly write articles on [https://medium.com/@irfanjpj19](https://medium.com/@irfanjpj19)
+\<p>
+\<img src="[https://skillicons.dev/icons?i=flutter,dart,android,kotlin,java](https://skillicons.dev/icons?i=flutter,dart,android,kotlin,java)" />
+\</p>
 
-- 💬 Ask me about **Flutter**
+**State Management & Architecture**
 
-- 📫 How to reach me **Irfanjpj19@gmail.com**
+\<p>
+\<img src="[https://skillicons.dev/icons?i=firebase](https://skillicons.dev/icons?i=firebase)" />
+\</p>
 
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+Riverpod · BLoC · GetX · Clean Architecture · MVVM
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/irfanabdulghaf4" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="irfanabdulghaf4" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/irfan-abdul-ghaffar/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="in/irfan-abdul-ghaffar/" height="30" width="40" /></a>
-<a href="https://medium.com/@irfandev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@irfanjpj19" height="30" width="40" /></a>
-<a href="https://irfanlogo.000webhostapp.com/#/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/rss.svg" alt="#/" height="30" width="40" /></a>
-</p>
+**Backend & Database**
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=php,laravel,python,fastapi,mongodb,mysql,sqlite](https://skillicons.dev/icons?i=php,laravel,python,fastapi,mongodb,mysql,sqlite)" />
+\</p>
 
-<!--<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/https://bmc.link/irfanjpj19"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://bmc.link/irfanjpj19" /></a><a href="https://ko-fi.com/https://bmc.link/irfanjpj19"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="https://bmc.link/irfanjpj19" /></a></p><br><br>-->
+REST APIs · Firebase Functions · Supabase
 
-<!-- <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=irfanabdulghaffar&show_icons=true&locale=en&layout=compact" alt="irfanabdulghaffar" /></p> -->
-<!-- 
-<p>&nbsp;<img align="left" src="https://github-readme-stats.vercel.app/api?username=irfanabdulghaffar&show_icons=true&locale=en" alt="irfanabdulghaffar" /></p>
- -->
+**Tools & Workflow**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,postman,figma,vscode,androidstudio](https://skillicons.dev/icons?i=git,github,postman,figma,vscode,androidstudio)" />
+\</p>
+
+CI/CD · GitHub Actions · Firebase App Distribution
+
+---
+
+### 🚀 Featured Work
+
+| Project                                                                               | Description                                                |
+| ------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| [Wedding Kards](https://play.google.com/store/apps/details?id=com.schuja.weddingcard) | Wedding invitation creation and customization application. |
+| [GitHub Projects](https://github.com/IrfanAbdulghaffar?tab=repositories)              | Explore my development projects and experiments.           |
+| [Portfolio](https://irfan-abdul-ghaffar-portfolio.vercel.app)                         | My work, experience, and professional background.          |
+
+---
+
+### 📊 GitHub Statistics
+
+\<p>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=IrfanAbdulghaffar&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=IrfanAbdulghaffar\&show_icons=true\&theme=github_dark\&hide_border=true)" />
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=IrfanAbdulghaffar&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=IrfanAbdulghaffar\&layout=compact\&theme=github_dark\&hide_border=true)" />
+\</p>
+
+\<p>
+\<img src="[https://streak-stats.demolab.com?user=IrfanAbdulghaffar&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=IrfanAbdulghaffar\&theme=github-dark-blue\&hide_border=true)" />
+\</p>
+
+---
+
+### 🤝 Let's Connect
+
+\<p> \<a href="[https://www.linkedin.com/in/irfan-abdul-ghaffar/](https://www.linkedin.com/in/irfan-abdul-ghaffar/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" /> \</a> \<a href="[https://github.com/IrfanAbdulghaffar](https://github.com/IrfanAbdulghaffar)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" /> \</a> \<a href="[https://medium.com/@irfanjpj19](https://medium.com/@irfanjpj19)"> \<img src="[https://img.shields.io/badge/Medium-Read%20My%20Articles-black?style=for-the-badge&logo=medium](https://img.shields.io/badge/Medium-Read%20My%20Articles-black?style=for-the-badge\&logo=medium)" /> \</a> \<a href="mailto\:irfanjpj19\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" /> \</a> \</p>
+
+**Building products, solving problems, and continuously improving.**
